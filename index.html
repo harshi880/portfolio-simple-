@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshini | Portfolio</title>
+  <style>
+    /* General */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #6a5acd;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #6a5acd;
+    }
+
+    /* Projects */
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 15px 0;
+      border-left: 5px solid #6a5acd;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 15px;
+    }
+
+    /* Button */
+    button {
+      padding: 10px 15px;
+      background: #6a5acd;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #5941a9;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Hello, I'm Harshini</h1>
+    <p>B.Sc Data Analytics Student</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m <b>Harshini</b>, a B.Sc Data Analytics student passionate about working with data, building projects, and learning new technologies.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>Python for Data Analysis</li>
+      <li>SQL & Databases</li>
+      <li>Data Visualization</li>
+      <li>HTML, CSS, JavaScript</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Data Analysis Project</h3>
+      <p>Analyzed datasets using Python and created visualization dashboards.</p>
+    </div>
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>This website is my simple portfolio made with HTML, CSS, and JS.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:harshini@example.com">harshini@example.com</a></p>
+    <button onclick="showMessage()">Say Hello 👋</button>
+    <p id="msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Harshini | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerText = "Thanks for visiting my portfolio 😊";
+    }
+  </script>
+</body>
+</html>
